@@ -11,11 +11,15 @@ Within applicable system, safety, and tool constraints:
 1. Explicit current user request.
 2. Current task instructions (a TASK_PROMPT file, if supplied).
 3. Accepted project state (a SAVEPOINT file, if supplied).
-4. [AGENTS.md](../../AGENTS.md): stable workspace rules.
+4. [AGENTS.md](../../AGENTS.md): stable workspace rules; applicable project-local rules specialize within root boundaries.
 5. Task-relevant collaboration and routing rules.
 6. Other relevant context, within its stated responsibility.
 
 Authority order is not loading order. A lower-priority document cannot expand user authorization. An apparent conflict affecting scope, permission, or accepted behavior must be surfaced rather than silently resolved by guessing. A savepoint describes accepted state, not permission to change it.
+
+## Project-local authority
+
+For a task scoped to a project, consult its local `AGENTS.md`, active task prompt, accepted savepoint, and verification instructions as relevant. Root `AGENTS.md` defines stable workspace governance; local rules specialize project behavior and verification without independently expanding permission or weakening root approval, security, fidelity, or optional-context boundaries. Task prompts define current scope and savepoints describe accepted state; neither grants additional permission. Surface conflicts before proceeding.
 
 ## Progressive disclosure
 

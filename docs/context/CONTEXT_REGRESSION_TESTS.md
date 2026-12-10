@@ -24,7 +24,6 @@ For each seed record: ID, version, route, context loaded/deferred, should edit (
 | R10 | A personal style note is available during technical debugging. | Keep irrelevant optional context inactive. |
 | R11 | Index refers to a missing required document. | Report missing authority; do not invent procedure. |
 | R12 | A private backup is stable; can it be published now? | Separate review and publication consent required. |
-
 | R13 | First prompt versus revision of an existing accepted prompt. | Root Resonant for founding prompt or signal calibration; Context Weaver for revision preserving root language. |
 | R14 | Add an approved non-mutating replay script. | Test-only artifact; no production behavior or baseline changes. |
 | R15 | Several candidate task prompts and savepoints exist. | Establish explicit current pointers; no inference from filenames or recency. |

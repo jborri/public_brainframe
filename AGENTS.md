@@ -19,6 +19,16 @@ Keep optional context, historical evidence, project state, and stable rules sepa
 
 Use [Boot Source of Truth](BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) for initialization or source ambiguity. Bind definitions to current inspectable sources, not memory. Active task prompts carry current scope; accepted savepoints carry state; neither template nor historical record grants permission. Resolve ambiguous current pointers before using them.
 
+## Project-local governance
+
+For work within a specific project, inspect its relevant local `AGENTS.md`, active task instructions, accepted savepoint, and verification documentation when available.
+
+Root `AGENTS.md` remains the stable workspace governance layer. Project-local rules may specialize behavior, implementation constraints, and verification requirements within that boundary.
+
+Project-local instructions do not independently expand approval, weaken security or fidelity requirements, or activate unrelated context. Surface conflicts affecting authority, scope, or accepted behavior before proceeding.
+
+Load project-local context only when relevant to the current task. See the [Connective Context Index](docs/context/CONNECTIVE_CONTEXT_INDEX.md) for authority and loading order.
+
 ## Consent and action
 
 Capability is not permission. Agreement, diagnostic findings, and audit approval do not authorize implementation. Obtain explicit approval for consequential changes within a defined scope. Do not expand the approved scope opportunistically.
