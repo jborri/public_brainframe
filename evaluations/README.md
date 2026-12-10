@@ -10,6 +10,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | BF-EVAL-01-ENV | [Offline qualification and ARM64 record verification](BF-EVAL-01/QUALIFICATION_VERIFICATION.md) | v0.4.0 and ARM64 synthetic record review accepted; actual backend unqualified |
 | BF-EVAL-01 | [Treatment design and source clearance checkpoint](BF-EVAL-01/TREATMENT_DESIGN_CHECKPOINT.md) | Native-source design accepted; clearance and implementation pending |
 | BF-EVAL-01 | [Trusted local source integrity](BF-EVAL-01/LOCAL_SOURCE_VERIFICATION.md) | BF-SP-EVAL-07 accepted; exact source reconciliation complete, formal clearance pending |
+| BF-EVAL-01 | [Operator source review closure](BF-EVAL-01/OPERATOR_SOURCE_REVIEW.md) | BF-SP-EVAL-08 accepted; 45/45 draft agreements reported, formal clearance pending |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
