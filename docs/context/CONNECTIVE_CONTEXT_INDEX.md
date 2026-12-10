@@ -1,0 +1,38 @@
+# Connective Context Index
+
+## Purpose
+
+Resolve context loading, file responsibility, and authority. Use the compact summary and index for ordinary orientation; consult this document when routing or authority is unclear.
+
+## Authority order
+
+Within applicable system, safety, and tool constraints:
+
+1. Explicit current user request.
+2. Current task instructions (a TASK_PROMPT file, if supplied).
+3. Accepted project state (a SAVEPOINT file, if supplied).
+4. [AGENTS.md](../../AGENTS.md): stable workspace rules.
+5. Task-relevant collaboration and routing rules.
+6. Other relevant context, within its stated responsibility.
+
+Authority order is not loading order. A lower-priority document cannot expand user authorization. An apparent conflict affecting scope, permission, or accepted behavior must be surfaced rather than silently resolved by guessing. A savepoint describes accepted state, not permission to change it.
+
+## Progressive disclosure
+
+Start with the current request and compact entry points. Use stable rules and only the additional material required for the task.
+
+| Need | Load |
+| --- | --- |
+| Quick orientation | [.SUMMARY.md](.SUMMARY.md), [.INDEX.md](.INDEX.md) |
+| Scope, consent, working rhythm, or evidence | [Collaboration Protocol](COLLABORATION_PROTOCOL.md) |
+| Action permissions | [Capability Matrix](CAPABILITY_MATRIX.md) |
+| Trigger or routing signal | [Trigger Matrix](TRIGGER_MATRIX.md) |
+| Coexistence or conflict | [Compatibility Matrix](COMPATIBILITY_MATRIX.md) |
+| Category definition | [Taxonomy](BRAINFRAME_TAXONOMY.md) |
+| Specialist perspective | Relevant entry in [Specialist Roles](SPECIALIST_ROLES.md) |
+
+Task instructions, accepted state, historical evidence, and optional context belong in their own bounded surfaces. Do not load unrelated optional context during technical work. Do not treat archives or prior claims as current evidence.
+
+If material required by a task is absent, stale, or inaccessible, name the limitation and obtain the authoritative copy when necessary. Do not invent a protocol, file, or permission.
+
+Keeper line: pointers, not payloads.

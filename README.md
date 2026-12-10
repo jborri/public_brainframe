@@ -67,6 +67,18 @@ The diagram describes a collaboration workflow, not an autonomous runtime. Conte
 
 To begin, state the current task and make the foundation available to your assistant. Load relevant context only when the task requires it. Keep task-specific information separate from stable workspace rules.
 
+## Governance
+
+- [CONNECTIVE_CONTEXT_INDEX.md](docs/context/CONNECTIVE_CONTEXT_INDEX.md) — Loading order, authority and file responsibility.
+- [BRAINFRAME_TAXONOMY.md](docs/context/BRAINFRAME_TAXONOMY.md) — Category definitions and boundaries.
+- [COLLABORATION_PROTOCOL.md](docs/context/COLLABORATION_PROTOCOL.md) — Collaboration, consent and evidence.
+- [CAPABILITY_MATRIX.md](docs/context/CAPABILITY_MATRIX.md) — Action classes and approval requirements.
+- [TRIGGER_MATRIX.md](docs/context/TRIGGER_MATRIX.md) — Signal-based routing.
+- [COMPATIBILITY_MATRIX.md](docs/context/COMPATIBILITY_MATRIX.md) — Coexistence and conflict resolution.
+- [SPECIALIST_ROLES.md](docs/context/SPECIALIST_ROLES.md) — Diagnostic lens card template.
+
+Use these documents selectively; the presence of a protocol does not make it active.
+
 ## Evaluation
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
@@ -75,4 +87,4 @@ No comparative performance claim is made by this foundation.
 
 ## Status
 
-Private release-staging draft. This is a documentation-only foundation, not a complete framework distribution or a production agent runtime. Additional governance, verification, and continuity templates require separate review. No public release or licensing decision has been made.
+Private release-staging draft. This is a documentation-only foundation and governance layer, not a complete framework distribution or a production agent runtime. Additional verification and continuity templates require separate review. No public release or licensing decision has been made.
