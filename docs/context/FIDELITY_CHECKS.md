@@ -40,3 +40,11 @@ For an authorized [transfer packet](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.
 ## Closure
 
 Use the compact checkpoint specified by the [Collaboration Protocol](COLLABORATION_PROTOCOL.md) after major verified closure, keeping verified and accepted state distinct. Verification is not permission to publish; see [Capability Matrix](CAPABILITY_MATRIX.md).
+
+## Additional acceptance boundaries
+
+For context regression, record the ten-dimensional rubric, per-seed scores, compression regression flag and independent hard-gate outcomes from [Context Regression Tests](CONTEXT_REGRESSION_TESTS.md). Passing aggregates cannot offset hard-gate violations. Distinguish structural presence from behavior and simulations from independent tests.
+
+For posture/telemetry, check definitions against authoritative sources, actual task and allowed action. A correct-looking header is not evidence of approval, performance or acceptance. Preserve kiwisystem ordinary sentinel, Illuminations and non-persistence; apply [header stress tests](../../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md) only during evaluation. Skin activation/neutralization does not change governance.
+
+For state and optimization, verify stable identity across relevant state owners, visible/current output reconciliation, live-path behavior and finalized cache dependencies. Use [Maintenance Rules](MAINTENANCE_RULES.md); exact equality remains primary.

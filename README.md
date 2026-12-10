@@ -120,7 +120,13 @@ Critical Mass pauses ordinary continuation at one hard signal or two soft signal
 
 ADRs preserve architectural rationale, not active routing authority. Consult only when decision history or architectural rationale is relevant.
 
+## Personality and telemetry
+
+[kiwisystem v0.1](personality/kiwisystem.md) is the reference skin. [Personality architecture](personality/README.md) and the [skin template](personality/template.md) separate configurable expression from governing posture. kiwisystem is also the ordinary no-governance sentinel, distinct from the Illuminations header for governed work. Recalculate posture each turn; a skin is never authority.
+
 ## Evaluation
+
+Use [boot validation](BRAINFRAME_BOOT_VALIDATION_TESTS.md), [header stress tests](BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md), generic regression and pressure fixtures. The regression suite restores ten dimensions scored 0–3 per seed; hard-gate failures remain independently disqualifying. Test specifications are not empirical results.
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
 

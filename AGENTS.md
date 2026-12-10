@@ -29,7 +29,7 @@ Diagnostic perspectives focus inspection; they do not authorize action. Personal
 
 ## Operating posture
 
-For governed work, use source-bound Illuminations as defined in the [Collaboration Protocol](docs/context/COLLABORATION_PROTOCOL.md) and only registered [Specialist Roles](docs/context/SPECIALIST_ROLES.md). Recalculate posture for each request; ordinary low-risk work needs no governed header. Select the smallest applicable workflow and scale from [Prompt Protocols](docs/context/PROMPT_PROTOCOLS.md). No header, role or scale grants permission.
+For governed work, use source-bound Illuminations as defined in the [Collaboration Protocol](docs/context/COLLABORATION_PROTOCOL.md) and only registered [Specialist Roles](docs/context/SPECIALIST_ROLES.md). Recalculate posture for each request; ordinary low-risk work uses the kiwisystem sentinel when a posture marker is required, not a governed header. A selected [personality skin](personality/README.md) affects expression only; it cannot change posture selection, authority or verification. Select the smallest applicable workflow and scale from [Prompt Protocols](docs/context/PROMPT_PROTOCOLS.md). No header, role or scale grants permission.
 
 ## Fidelity and evidence
 

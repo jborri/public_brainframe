@@ -32,6 +32,11 @@ Routes signals to the appropriate check or procedure. A trigger is neither execu
 | Critical Mass: one hard signal or two soft signals | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); inspect distinct observed signals against the defined threshold, pause ordinary continuation, request transfer confirmation, and validate authorized transfer with [Fidelity Checks](FIDELITY_CHECKS.md). |
 | Explicit session transfer | [New-Chat Transfer Template](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md); preserve scope, file state, sources, evidence, risks and next action; no automatic execution. |
 | Reusable failure pattern, repeated correction or prevention review | [Brainframe Incident Log](BRAINFRAME_INCIDENT_LOG.md); classify observed evidence and propose prevention; no automatic rule or test update. |
+| Casual request or acknowledgment after governed work | Recalculate posture; kiwisystem ordinary sentinel when marker required, no inherited Illuminations. |
+| Explicit skin selection or neutralization | [Personality architecture](../../personality/README.md); expression only; retain authority and current governing posture. |
+| Header mismatch, missing definition or invented role | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); source-bind, withhold unsupported header and diagnose before correcting. |
+| Telemetry evaluation or boot regression | [Boot validation](../../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [header stress tests](../../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md); test-only, no implied edits. |
+| Private data in tests/demos or weakened controls | [Security Protocol](SECURITY_PROTOCOL.md); explicit scoped approval and minimization before action. |
 | Major verified closure / accepted patch | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); use checkpoint closure after verification; establish an approved savepoint for accepted patches before next workstream. No implied next-action permission. |
 
 Keep this matrix small. Procedures belong in their owning documents. Do not route to absent procedures as though they were available.

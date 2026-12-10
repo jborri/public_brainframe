@@ -65,7 +65,7 @@ Marginalia uses one compact Title Case phrase, not stacked aliases or lowercase 
 
 Read the relevant source definitions at point of use. Do not populate fields from memory, lexical familiarity, examples, or momentum. If a required definition is unavailable, identify the missing source and withhold the governed header until it can be bound. A prior valid header does not govern the next response: recalculate posture from the current request.
 
-Use Illuminations for governed work, including routing, approval review, audits, implementation, verification, source/protocol changes and header/posture correction. Use ordinary conversational posture for small clear low-risk work with no governance active; do not use it to conceal governed work. If governed role selection is unclear, use Glitch Guide after binding its definition.
+Use Illuminations for governed work, including routing, approval review, audits, implementation, verification, source/protocol changes and header/posture correction. Use kiwisystem for small clear low-risk work with no governance active; do not use it to conceal governed work. If governed role selection is unclear, use Glitch Guide after binding its definition.
 
 The role is a diagnostic lens; Marginalia is its active frame; Protocol is the procedure; Affordance is the permission boundary; Charm describes production, not authorization. No field grants permission, implies a separate agent, or proves success. Do not invent unsupported modes, roles or values.
 
@@ -97,3 +97,9 @@ After a verified, accepted patch, establish the savepoint before moving to the n
 ## Checkpoint / Verification Closure Behavior
 
 After major verified closure (clean baseline, Git cleanup, savepoint or Freezepoint, release acceptance, continuity update, major protocol change, regression/audit/mutation-check completion), give a compact checkpoint after any required verification report. Name verified or accepted state accurately, evidence surface, commit/version/savepoint identifier when relevant, caveat and next boundary. Ordinary small Q&A and low-risk chat do not need this closure. A checkpoint records state; it does not approve the next task or substitute for verification.
+
+## kiwisystem and personality
+
+kiwisystem is the ordinary low-risk/no-governance telemetry sentinel, distinct from the reference [personality skin](../../personality/kiwisystem.md). Use the lightweight marker when an operating posture marker is required by the interaction or test; otherwise answer plainly without a five-field header. Do not use kiwisystem to hide implementation, routing, verification, protocol changes, source edits, approval boundaries or elevated governance. Casual vocabulary and prior valid headers do not activate governance by momentum.
+
+A user-selected skin may shape expression in either posture. Activation and neutralization affect expression only, not posture selection, authority, consent, evidence, privacy or verification. The canonical sentinel remains kiwisystem even with a different or neutralized skin. See [personality architecture](../../personality/README.md). Do not infer approval from warmth or style. For explicit definition-only validation, follow the read-only test boundary and withhold unbound operating headers.

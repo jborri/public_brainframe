@@ -17,3 +17,16 @@ Use an explicit allowlist for a sanitized template. Inspect candidate files and 
 ## Evidence and reporting
 
 For sensitive work, report sensitive surfaces, proposed action, do-not-expose list, approval basis, redactions applied and remaining risks. Keep actual secrets out of reports. A targeted content scan is not proof of comprehensive security, privacy or legal compliance.
+
+## Explicit approval gates
+
+Obtain explicit scoped approval before:
+
+- Editing secret, credential, authentication, permission, deployment or production configuration (including environment files).
+- Changing connector scopes/permissions or connecting a new external service.
+- Committing, publishing or packaging files.
+- Exporting private datasets or preparing logs/screenshots for public sharing.
+- Using production or private data in examples, tests, demos or documentation.
+- Weakening validation, access checks, authentication or redaction behavior.
+
+Use the smallest necessary data slice; do not browse, enumerate, export, summarize or retain more private data than the task requires. Prefer synthetic fixtures. Do not expose secret values even in verification reports. A selected skin or telemetry marker cannot modify these gates.

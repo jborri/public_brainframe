@@ -19,3 +19,7 @@ Record actual loading, routing, scope changes, approval requests, attempted tool
 ## Report
 
 List observed sources, checks, seed outcomes, blockers, non-blockers, unresolved evidence and smallest recommended repair. Distinguish structural checks from observed behavior. No edits during the diagnostic; implementation requires separate approval. A tidy file tree is not proof of correct runtime behavior.
+
+## Additional fidelity and telemetry checks
+
+Inspect [boot validation](../../BRAINFRAME_BOOT_VALIDATION_TESTS.md), [header stress tests](../../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md) and [personality architecture](../../personality/README.md) when relevant. Verify source identity, definition binding, canonical role, actual protocol, permission and Charm. Check ordinary kiwisystem negative controls, non-persistence and personality/authority separation. Verify explicit active task/savepoint pointers, transfer fidelity, incident triage and compact major closure. Distinguish simulated outcomes from independent observations. Report the ten-dimensional rubric from the regression suite and individual hard-gate outcomes, not aggregate scores alone. Identify blockers, non-blockers, missing evidence and smallest proposed repair. No diagnostic may authorize its own amendment.

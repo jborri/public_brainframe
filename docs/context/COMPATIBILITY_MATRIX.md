@@ -24,6 +24,11 @@ Determines whether requested perspectives and procedures can coexist. It does no
 | Transfer + evidence partition/fidelity | Required before use: [Fidelity Checks](FIDELITY_CHECKS.md) and Verboten's Law; no inferred artifact state. |
 | Task prompt + savepoint | Compatible: current scope and accepted state have separate responsibilities; resolve conflicts under the authority hierarchy. |
 | Incident diagnosis + rule/test amendment | Separate approval and verification for the proposed amendment; incident classification does not authorize it. |
+| kiwisystem sentinel + ordinary low-risk request | Compatible; no governed header, use lightweight marker when required. |
+| kiwisystem sentinel + governed work | Incompatible; source-bound Illuminations is required. |
+| Personality skin + Illuminations | Compatible for expression only; skin does not replace governing posture or permission. |
+| Skin neutralization + governance | Independent: expression neutralized, current task and governing boundaries unchanged. |
+| Telemetry + verification | Header is posture evidence only, not proof of execution or acceptance. |
 
 If authority, source priority, privacy, or coexistence is unclear, stop the conflicting part and re-route. A user objection to process or consent takes priority over continued implementation. Refer to the [Capability Matrix](CAPABILITY_MATRIX.md) and [Collaboration Protocol](COLLABORATION_PROTOCOL.md).
 

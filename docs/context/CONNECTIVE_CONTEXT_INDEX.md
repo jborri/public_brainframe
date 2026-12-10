@@ -23,6 +23,8 @@ Start with the current request and compact entry points. Use stable rules and on
 
 | Need | Load |
 | --- | --- |
+| Selected personality skin or neutralization | [Personality architecture](../../personality/README.md); load only selected skin, not unrelated optional context |
+| Boot or posture evaluation | [Boot validation](../../BRAINFRAME_BOOT_VALIDATION_TESTS.md), [header stress tests](../../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md); test-only |
 | Quick orientation | [.SUMMARY.md](.SUMMARY.md), [.INDEX.md](.INDEX.md) |
 | Initialization or source precedence ambiguity | [Boot Source of Truth](../../BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) |
 | Current task scope | Active TASK_PROMPT record if supplied; [task template](TASK_PROMPT_TEMPLATE.md) only for authorized drafting/creation |
