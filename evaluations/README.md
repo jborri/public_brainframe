@@ -5,6 +5,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | Evaluation | Evidence | Status |
 | --- | --- | --- |
 | BF-EVAL-01 | [Offline harness verification](BF-EVAL-01/OFFLINE_VERIFICATION.md) | Synthetic harness verified; independent behavioral evaluation pending |
+| BF-EVAL-01-ENV | [Offline isolation verification](BF-EVAL-01/ISOLATION_VERIFICATION.md) | Fixed offline workers verified on tested Linux host; model integration pending |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
