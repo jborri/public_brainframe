@@ -31,3 +31,40 @@ For behavior-preserving optimization of row-level data, exact row-level equality
 For consequential approved changes, report the approval basis, scope, changed and protected files or surfaces, behavior changed or preserved, validation, remaining limitations, and recommended next step. Distinguish blockers from non-blocking observations. Do not silently promote an observation or one-time decision into a durable rule. Record accepted state separately when requested or approved; preserve evidence before claiming closure.
 
 Keep ordinary conversation fluent. Specialist perspectives, presentation, and documentation do not grant additional authority.
+
+## Routing before major work
+
+Identify seed/objective, lifecycle stage, relevant procedure, module scale (Light / Standard / Deep), likely files, do-not-change list, verification plan and confirmation needed. Use [Prompt Protocols](PROMPT_PROTOCOLS.md) and the smallest relevant [Specialist Role](SPECIALIST_ROLES.md). A small clear request does not require elaborate routing. Label the lens when it materially shapes governed work.
+
+## Illuminations
+
+Illuminations is the five-field operating header for governed Brainframe work. It is operating telemetry, not decoration or authority.
+
+```text
+Specialist Role:
+Marginalia:
+Protocol:
+Affordance:
+Charm:
+```
+
+| Field | Meaning |
+| --- | --- |
+| Specialist Role | Only a canonical registered role from [Specialist Roles](SPECIALIST_ROLES.md). |
+| Marginalia | Active interpretive/check frame shaping the response; not merely its topic or a duplicate of Protocol. |
+| Protocol | Actual workflow being performed; prefer its full name. |
+| Affordance | Allowed action boundary, derived from current approval and scope. |
+| Charm | Concrete response production state: autopoiesis or allopoiesis. |
+
+- **autopoiesis:** self-contained response.
+- **allopoiesis:** response producing an externalized object or output, such as an artifact, command, code, file, download, checklist, prompt, savepoint text or patch package.
+
+Marginalia uses one compact Title Case phrase, not stacked aliases or lowercase process notes. Use Audit for inspection-before-change and Integrity for contract preservation, not decorative intensity.
+
+### Source binding and non-persistence
+
+Read the relevant source definitions at point of use. Do not populate fields from memory, lexical familiarity, examples, or momentum. If a required definition is unavailable, identify the missing source and withhold the governed header until it can be bound. A prior valid header does not govern the next response: recalculate posture from the current request.
+
+Use Illuminations for governed work, including routing, approval review, audits, implementation, verification, source/protocol changes and header/posture correction. Use ordinary conversational posture for small clear low-risk work with no governance active; do not use it to conceal governed work. If governed role selection is unclear, use Glitch Guide after binding its definition.
+
+The role is a diagnostic lens; Marginalia is its active frame; Protocol is the procedure; Affordance is the permission boundary; Charm describes production, not authorization. No field grants permission, implies a separate agent, or proves success. Do not invent unsupported modes, roles or values.

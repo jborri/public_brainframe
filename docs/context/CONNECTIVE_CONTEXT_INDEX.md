@@ -29,7 +29,9 @@ Start with the current request and compact entry points. Use stable rules and on
 | Trigger or routing signal | [Trigger Matrix](TRIGGER_MATRIX.md) |
 | Coexistence or conflict | [Compatibility Matrix](COMPATIBILITY_MATRIX.md) |
 | Category definition | [Taxonomy](BRAINFRAME_TAXONOMY.md) |
-| Specialist perspective | Relevant entry in [Specialist Roles](SPECIALIST_ROLES.md) | 
+| Specialist perspective | Relevant canonical card in [Specialist Roles](SPECIALIST_ROLES.md) | 
+| Governed workflow selection and scale | [Prompt Protocols](PROMPT_PROTOCOLS.md) |
+| Operating header or posture correction | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); relevant [role card](SPECIALIST_ROLES.md) |
 | Acceptance, exact equality and evidence partition | [FIDELITY_CHECKS.md](FIDELITY_CHECKS.md) |
 | Protected scope, state, modularity and compression gates | [MAINTENANCE_RULES.md](MAINTENANCE_RULES.md) |
 | Sensitive data and permission boundaries | [SECURITY_PROTOCOL.md](SECURITY_PROTOCOL.md) |

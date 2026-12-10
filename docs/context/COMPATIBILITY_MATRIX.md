@@ -13,7 +13,15 @@ Determines whether requested perspectives and procedures can coexist. It does no
 | Trigger + protocol | Trigger routes; protocol defines the procedure. |
 | Verification + historical evidence | Distinguish historical evidence from current observed state. |
 | Scope expansion + prior approval | Prior approval does not cover the expanded action. |
+| Trigger + Prompt Protocols | Compatible: trigger routes; [Prompt Protocols](PROMPT_PROTOCOLS.md) defines workflow. |
+| Trigger + compatibility review | Compatible: signal initiates check; this matrix decides coexistence. |
+| Glitch Guide + audit | Compatible for routing/diagnosis only; no patch authority. |
+| Root Resonant + initial prompt/naming calibration | Compatible within diagnostic/design scope; later prompt revision routes to Context Weaver unless the actual goal is signal calibration. |
+| Illuminations + governed work | Required when applicable; source-bound telemetry does not grant permission or prove verification. |
+| Module scale + action permission | Independent; deeper work does not expand scope or authority. |
 
 If authority, source priority, privacy, or coexistence is unclear, stop the conflicting part and re-route. A user objection to process or consent takes priority over continued implementation. Refer to the [Capability Matrix](CAPABILITY_MATRIX.md) and [Collaboration Protocol](COLLABORATION_PROTOCOL.md).
 
 Keeper line: compatibility decides coexistence; it does not create authority.
+
+Re-route when the task moves from doing to diagnosing, a procedure attempts to authorize its own repair, or the user challenges scope or posture. Do not combine incompatible work simply because a previous response used a particular header.

@@ -75,7 +75,10 @@ To begin, state the current task and make the foundation available to your assis
 - [CAPABILITY_MATRIX.md](docs/context/CAPABILITY_MATRIX.md) — Action classes and approval requirements.
 - [TRIGGER_MATRIX.md](docs/context/TRIGGER_MATRIX.md) — Signal-based routing.
 - [COMPATIBILITY_MATRIX.md](docs/context/COMPATIBILITY_MATRIX.md) — Coexistence and conflict resolution.
-- [SPECIALIST_ROLES.md](docs/context/SPECIALIST_ROLES.md) — Diagnostic lens card template.
+- [SPECIALIST_ROLES.md](docs/context/SPECIALIST_ROLES.md) — Nine canonical diagnostic lenses and reusable role card template.
+- [PROMPT_PROTOCOLS.md](docs/context/PROMPT_PROTOCOLS.md) — Ten prompt types, generic workflow structures and module scale.
+
+Illuminations, defined in the Collaboration Protocol, makes governed posture visible through five fields: Specialist Role, Marginalia, Protocol, Affordance and Charm. It records the active lens, workflow and permission boundary without granting authority. Ordinary low-risk work does not need a governed header.
 
 Use these documents selectively; the presence of a protocol does not make it active.
 

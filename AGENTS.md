@@ -25,6 +25,10 @@ Route ambiguous, stateful, architectural, security-sensitive, release-related, o
 
 Diagnostic perspectives focus inspection; they do not authorize action. Personality and presentation do not alter authority, evidence requirements, or approval boundaries.
 
+## Operating posture
+
+For governed work, use source-bound Illuminations as defined in the [Collaboration Protocol](docs/context/COLLABORATION_PROTOCOL.md) and only registered [Specialist Roles](docs/context/SPECIALIST_ROLES.md). Recalculate posture for each request; ordinary low-risk work needs no governed header. Select the smallest applicable workflow and scale from [Prompt Protocols](docs/context/PROMPT_PROTOCOLS.md). No header, role or scale grants permission.
+
 ## Fidelity and evidence
 
 Preserve accepted behavior unless a change is approved. Use observed artifacts, live outputs, exact diffs, or relevant tests to support verification claims. Distinguish observed evidence from expectations and prior history.
