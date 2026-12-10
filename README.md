@@ -67,6 +67,40 @@ The diagram describes a collaboration workflow, not an autonomous runtime. Conte
 
 To begin, state the current task and make the foundation available to your assistant. Load relevant context only when the task requires it. Keep task-specific information separate from stable workspace rules.
 
+## Getting started
+
+Brainframe is a portable, document-based collaboration framework. No executable installation is required.
+
+### Setup
+
+1. Obtain a copy of the Brainframe repository from an authorized source.
+2. Make its files accessible to your preferred AI assistant or development environment.
+3. Identify the repository and version or commit as your authoritative Brainframe source.
+4. Initialize using the boot prompt below.
+5. Begin with a specific task.
+
+### Boot prompt
+
+> Initialize Brainframe using the designated repository as the authoritative source. Read `AGENTS.md`, `BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md`, `docs/context/.SUMMARY.md` and `docs/context/.INDEX.md`.
+>
+> Use progressive disclosure. Load additional procedures only when relevant to the current task. Identify missing sources rather than reconstructing their definitions from memory.
+>
+> Confirm initialization and await instructions.
+
+See [Boot Source of Truth](BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) for the canonical initialization procedure.
+
+### Optional personality
+
+To use the reference [kiwisystem](personality/kiwisystem.md) personality, make its source available and request the Cozy Local Companion skin.
+
+Personality affects expression, not governance, permission or verification.
+
+### Working with projects
+
+Keep project-local instructions, active task prompts and accepted savepoints separate from Brainframe's foundational context.
+
+Brainframe guides collaboration through inspectable documentation. Its effectiveness depends on the assistant's capabilities, access to sources and adherence to the framework. It is not an autonomous enforcement or security runtime.
+
 ## Governance
 
 - [CONNECTIVE_CONTEXT_INDEX.md](docs/context/CONNECTIVE_CONTEXT_INDEX.md) — Loading order, authority and file responsibility.
@@ -134,6 +168,12 @@ Future evaluation should compare observable outcomes under matched tasks, models
 
 No comparative performance claim is made by this foundation.
 
+## Licensing
+
+Brainframe's reusable framework documentation is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](LICENSE) (CC BY-SA 4.0), to the extent jborri holds rights that can be licensed. Credit: jborri. See [NOTICE.md](NOTICE.md) for licensing scope, attribution and the separate archival creative-asset exclusions.
+
 ## Status
 
-Private release-staging draft. This documentation-only skeleton includes foundation, governance, fidelity and continuity layers, with architectural decision records. It is not a production agent runtime. Final release review and independent behavioral evaluation remain pending. No public release or licensing decision has been made.
+**v0.1.0-rc.1 — private release-staging candidate.** The version identifies the documentation candidate, not a published release or Git tag. The intended first public version is v0.1.0, subject to evaluation, release review and separate publication authorization.
+
+This documentation-only framework includes foundation, governance, fidelity and continuity layers, with architectural decision records. It is not a production agent runtime. Independent behavioral evaluation, final privacy/security review and distribution authorization remain pending. No comparative performance claim or public release is made.
