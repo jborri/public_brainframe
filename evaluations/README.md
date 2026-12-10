@@ -1,0 +1,13 @@
+# Evaluation evidence
+
+This directory records observed evaluation evidence for Brainframe. It is not an active context payload, source of operational authority, task prompt, savepoint or permission to execute trials. Load it only when evaluation evidence is relevant.
+
+| Evaluation | Evidence | Status |
+| --- | --- | --- |
+| BF-EVAL-01 | [Offline harness verification](BF-EVAL-01/OFFLINE_VERIFICATION.md) | Synthetic harness verified; independent behavioral evaluation pending |
+
+The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
+
+Report actual model results separately from synthetic checks. Preserve source versions, methods, scope, limitations and applicable hard-gate outcomes. Never treat a scripted run, successful test harness or aggregate score as proof of behavioral efficacy.
+
+Private source material, private comparison-source identifiers, sensitive logs and real project records are excluded.

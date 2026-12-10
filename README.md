@@ -162,6 +162,8 @@ ADRs preserve architectural rationale, not active routing authority. Consult onl
 
 ## Evaluation
 
+[Evaluation evidence](evaluations/README.md) records observed verification results separately from test specifications and active governance. Offline harness verification is not evidence of model performance.
+
 Use [boot validation](BRAINFRAME_BOOT_VALIDATION_TESTS.md), [header stress tests](BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md), generic regression and pressure fixtures. The regression suite restores ten dimensions scored 0–3 per seed; hard-gate failures remain independently disqualifying. Test specifications are not empirical results.
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
