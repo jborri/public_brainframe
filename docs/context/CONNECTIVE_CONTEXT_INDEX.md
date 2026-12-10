@@ -37,6 +37,8 @@ Start with the current request and compact entry points. Use stable rules and on
 | Generic behavior regression fixtures | [CONTEXT_REGRESSION_TESTS.md](CONTEXT_REGRESSION_TESTS.md) |
 | Adversarial boundary fixtures | [BRAINFRAME_PRESSURE_TESTS.md](BRAINFRAME_PRESSURE_TESTS.md) |
 | Read-only structural and behavioral assessment | [CONTEXT_FRAMEWORK_DIAGNOSTIC.md](CONTEXT_FRAMEWORK_DIAGNOSTIC.md) |
+| Explicit continuity, glossary, object index, future prompts or handoff | [Living Scriptures module](LIVING_SCRIPTURES_MODULE.md); then only the relevant [codex files](../living_scriptures/LIVING_SCRIPTURES.md) |
+| Draft a continuity creation or update request | [Living Scriptures Prompts](LIVING_SCRIPTURES_PROMPTS.md) |
 
 Task instructions, accepted state, historical evidence, and optional context belong in their own bounded surfaces. Do not load unrelated optional context during technical work. Do not treat archives or prior claims as current evidence.
 

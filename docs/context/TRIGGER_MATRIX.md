@@ -16,6 +16,7 @@ Routes signals to the appropriate check or procedure. A trigger is neither execu
 | Multiple lenses or incompatible procedures | [Compatibility Matrix](COMPATIBILITY_MATRIX.md); resolve coexistence or exit. |
 | Sensitive data, external actions, or public sharing | [Capability Matrix](CAPABILITY_MATRIX.md); require appropriate scope, consent, and [security review](SECURITY_PROTOCOL.md); for sharing consult [release profiles](BACKUP_AND_RELEASE_PROFILES.md). |
 | Missing or stale source | Name the missing authority; obtain the authoritative material if necessary. |
+| Explicit request for continuity, glossary or handoff | [Living Scriptures module](LIVING_SCRIPTURES_MODULE.md); documentation-only scope. |
 | Verified milestone | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); report observed closure and limits. |
 
 Keep this matrix small. Procedures belong in their owning documents. Do not route to absent procedures as though they were available.

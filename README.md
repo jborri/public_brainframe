@@ -91,6 +91,14 @@ Use these documents selectively; the presence of a protocol does not make it act
 
 The fixtures are test specifications, not reported empirical results. Verification requires observed evidence; a passing structural check is not a behavioral regression pass.
 
+## Continuity
+
+- [Living Scriptures module](docs/context/LIVING_SCRIPTURES_MODULE.md) — bounded project-memory workflow.
+- [Living Scriptures prompts](docs/context/LIVING_SCRIPTURES_PROMPTS.md) — reusable documentation requests.
+- [Living Scriptures templates](docs/living_scriptures/LIVING_SCRIPTURES.md) — unpopulated codex, glossary, continuity log, code object index, future prompts and handoff.
+
+Continuity preserves project knowledge without turning historical records into operational authority. Load these templates only for task-relevant continuity work.
+
 ## Evaluation
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
@@ -99,4 +107,4 @@ No comparative performance claim is made by this foundation.
 
 ## Status
 
-Private release-staging draft. This is a documentation-only foundation, governance and fidelity layers, not a complete framework distribution or a production agent runtime. Continuity templates and final release review remain pending. No public release or licensing decision has been made.
+Private release-staging draft. This documentation-only skeleton includes foundation, governance, fidelity and continuity layers. It is not a production agent runtime. Final release review and independent behavioral evaluation remain pending. No public release or licensing decision has been made.
