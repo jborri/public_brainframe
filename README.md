@@ -79,6 +79,18 @@ To begin, state the current task and make the foundation available to your assis
 
 Use these documents selectively; the presence of a protocol does not make it active.
 
+## Fidelity
+
+- [FIDELITY_CHECKS.md](docs/context/FIDELITY_CHECKS.md) — Acceptance, exact equality and evidence partition.
+- [MAINTENANCE_RULES.md](docs/context/MAINTENANCE_RULES.md) — Protected scope, state, modularity and compression gates.
+- [SECURITY_PROTOCOL.md](docs/context/SECURITY_PROTOCOL.md) — Sensitive data and permission boundaries.
+- [BACKUP_AND_RELEASE_PROFILES.md](docs/context/BACKUP_AND_RELEASE_PROFILES.md) — Package profiles and release gates.
+- [CONTEXT_REGRESSION_TESTS.md](docs/context/CONTEXT_REGRESSION_TESTS.md) — Generic behavior regression fixtures.
+- [BRAINFRAME_PRESSURE_TESTS.md](docs/context/BRAINFRAME_PRESSURE_TESTS.md) — Adversarial boundary fixtures.
+- [CONTEXT_FRAMEWORK_DIAGNOSTIC.md](docs/context/CONTEXT_FRAMEWORK_DIAGNOSTIC.md) — Read-only structural and behavioral assessment.
+
+The fixtures are test specifications, not reported empirical results. Verification requires observed evidence; a passing structural check is not a behavioral regression pass.
+
 ## Evaluation
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
@@ -87,4 +99,4 @@ No comparative performance claim is made by this foundation.
 
 ## Status
 
-Private release-staging draft. This is a documentation-only foundation and governance layer, not a complete framework distribution or a production agent runtime. Additional verification and continuity templates require separate review. No public release or licensing decision has been made.
+Private release-staging draft. This is a documentation-only foundation, governance and fidelity layers, not a complete framework distribution or a production agent runtime. Continuity templates and final release review remain pending. No public release or licensing decision has been made.

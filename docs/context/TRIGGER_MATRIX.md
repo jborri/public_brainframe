@@ -11,10 +11,10 @@ Routes signals to the appropriate check or procedure. A trigger is neither execu
 | Explicit request to edit or commit | [Capability Matrix](CAPABILITY_MATRIX.md); verify exact action and approved scope. |
 | Consent or scope objection | Stop affected implementation; address the objection first. |
 | Stateful, architectural, scoring, or behavior-changing request | Route and establish protected behavior and evidence before implementation. |
-| Request for optimization or context compression | Establish baseline, scope, fidelity gate, and regression evidence before action. |
-| Live output contradicts expected behavior | Diagnose the live path; do not claim acceptance from intent or helper tests. |
+| Request for optimization or context compression | [Maintenance Rules](MAINTENANCE_RULES.md) and [Fidelity Checks](FIDELITY_CHECKS.md); establish baseline, scope and applicable regression evidence before action. |
+| Live output contradicts expected behavior | [Fidelity Checks](FIDELITY_CHECKS.md); diagnose the live path, not intent or helper tests. |
 | Multiple lenses or incompatible procedures | [Compatibility Matrix](COMPATIBILITY_MATRIX.md); resolve coexistence or exit. |
-| Sensitive data, external actions, or public sharing | [Capability Matrix](CAPABILITY_MATRIX.md); require appropriate scope, consent, and review. |
+| Sensitive data, external actions, or public sharing | [Capability Matrix](CAPABILITY_MATRIX.md); require appropriate scope, consent, and [security review](SECURITY_PROTOCOL.md); for sharing consult [release profiles](BACKUP_AND_RELEASE_PROFILES.md). |
 | Missing or stale source | Name the missing authority; obtain the authoritative material if necessary. |
 | Verified milestone | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); report observed closure and limits. |
 
