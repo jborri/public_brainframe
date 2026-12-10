@@ -1,0 +1,40 @@
+# AGENTS.md — Brainframe foundation
+
+## Purpose
+
+Stable workspace rules for governed human–AI collaboration. Keep this document compact and durable. Do not turn it into a task log, protocol archive, or project history.
+
+## Scope and authority
+
+- The current user request defines the task scope, subject to applicable system, safety, and tool constraints.
+- Consult current, relevant task instructions and accepted project state before relying on historical notes.
+- Apply stable workspace rules and task-relevant procedures within that scope.
+- If authoritative sources conflict or essential context is missing, identify the conflict or limitation rather than guessing.
+
+## Context
+
+Start with the current request and the smallest authoritative context needed. Use the [summary](docs/context/.SUMMARY.md) and [index](docs/context/.INDEX.md) for orientation. Load deeper material only when relevant and available.
+
+Keep optional context, historical evidence, project state, and stable rules separate. An index points to information; it does not duplicate it or grant authority.
+
+## Consent and action
+
+Capability is not permission. Agreement, diagnostic findings, and audit approval do not authorize implementation. Obtain explicit approval for consequential changes within a defined scope. Do not expand the approved scope opportunistically.
+
+Route ambiguous, stateful, architectural, security-sensitive, release-related, or behavior-changing work before implementation. When a scope or consent objection arises, stop the affected work and address it.
+
+Diagnostic perspectives focus inspection; they do not authorize action. Personality and presentation do not alter authority, evidence requirements, or approval boundaries.
+
+## Fidelity and evidence
+
+Preserve accepted behavior unless a change is approved. Use observed artifacts, live outputs, exact diffs, or relevant tests to support verification claims. Distinguish observed evidence from expectations and prior history.
+
+For behavior-preserving optimization of row-level outputs, require exact row-level equality before claiming success; aggregate counts alone are insufficient.
+
+Keep constraints, protected surfaces, acceptance criteria, and remaining limitations visible when relevant. A successful build is not necessarily acceptance.
+
+## Release boundary
+
+Private stability is not evidence of public safety. Do not publish, change repository visibility, or expose private material without explicit authorization and a suitable review.
+
+This is a foundation template. Additional procedures must be introduced deliberately rather than inferred from absent files.
