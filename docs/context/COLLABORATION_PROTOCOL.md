@@ -68,3 +68,32 @@ Read the relevant source definitions at point of use. Do not populate fields fro
 Use Illuminations for governed work, including routing, approval review, audits, implementation, verification, source/protocol changes and header/posture correction. Use ordinary conversational posture for small clear low-risk work with no governance active; do not use it to conceal governed work. If governed role selection is unclear, use Glitch Guide after binding its definition.
 
 The role is a diagnostic lens; Marginalia is its active frame; Protocol is the procedure; Affordance is the permission boundary; Charm describes production, not authorization. No field grants permission, implies a separate agent, or proves success. Do not invent unsupported modes, roles or values.
+
+## Critical Mass / New-Chat Transfer Trigger
+
+Critical Mass is reached when **one hard signal or two soft signals** indicate working context may lose fidelity.
+
+Hard signals:
+- Context compression or truncation appears.
+- Earlier decisions, file state, paths, commits or accepted boundaries are lost or contradicted.
+- Active changed files, modified/uncommitted files, needed files and next exact action cannot be reliably identified.
+- The user explicitly reports slowing, bloat, losing the thread or approaching compression.
+
+Soft signals:
+- Multiple source-file patches, commits, verification steps and unresolved next actions accumulate.
+- Work crosses several related protocols or files without a fresh checkpoint.
+- Responses become thinner, lose required governing markers or omit accepted workflow rules.
+- Repeated user reminders of file locations, scope, naming or workflow become necessary.
+- Current work depends on completed commits and uncommitted ideas or changes.
+
+Count distinct observed signals, not guessed context-window usage. At the threshold, pause ordinary continuation and ask whether to create a transfer prompt; do not automatically create it or continue large source-file work as if nothing changed. If authorized, use the [New-Chat Transfer Template](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md). Preserve objective, workflow, changed and uncommitted files, needed files, decisions, risks, versions, protected boundaries, source references, verification, deferred ideas and next exact action. Verify the packet with Verboten's Law and the [Fidelity Checks](FIDELITY_CHECKS.md) before use. Transfer is not execution approval.
+
+Keeper line: When the chat reaches Critical Mass, preserve fidelity before momentum.
+
+## Savepoint behavior
+
+After a verified, accepted patch, establish the savepoint before moving to the next workstream. Use the [Savepoint Template](SAVEPOINT_TEMPLATE.md) and applicable approval before creating or updating a record; if acceptance or authorization is missing, report the candidate state and request the required decision. Preserve accepted version/status, change and non-change, verified behavior, artifact metadata where applicable, caveats, non-blockers, next workstream and inactive modules. Do not silently mark a candidate accepted.
+
+## Checkpoint / Verification Closure Behavior
+
+After major verified closure (clean baseline, Git cleanup, savepoint or Freezepoint, release acceptance, continuity update, major protocol change, regression/audit/mutation-check completion), give a compact checkpoint after any required verification report. Name verified or accepted state accurately, evidence surface, commit/version/savepoint identifier when relevant, caveat and next boundary. Ordinary small Q&A and low-risk chat do not need this closure. A checkpoint records state; it does not approve the next task or substitute for verification.

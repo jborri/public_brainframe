@@ -27,6 +27,11 @@ Routes signals to the appropriate check or procedure. A trigger is neither execu
 | Authority-bearing compression | Controlled Decay; approved per-file contract before editing, regression evidence before acceptance. |
 | Governed work or header correction | [Collaboration Protocol](COLLABORATION_PROTOCOL.md) (Illuminations); bind definitions and recalculate current posture; no inherited authority. |
 | Deprecated or unregistered role name | [Specialist Roles](SPECIALIST_ROLES.md); use canonical name only when entry conditions are met. |
-| Verified milestone | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); report observed closure and limits. |
+| Explicit boot or unclear source precedence | [Boot Source of Truth](../../BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md); identify authoritative version and bind definitions before governed use. |
+| Multiple task prompts/savepoints or ambiguous active state | [Connective Context Index](CONNECTIVE_CONTEXT_INDEX.md); identify explicit current pointer or obtain clarification; do not infer active state. |
+| Critical Mass: one hard signal or two soft signals | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); inspect distinct observed signals against the defined threshold, pause ordinary continuation, request transfer confirmation, and validate authorized transfer with [Fidelity Checks](FIDELITY_CHECKS.md). |
+| Explicit session transfer | [New-Chat Transfer Template](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md); preserve scope, file state, sources, evidence, risks and next action; no automatic execution. |
+| Reusable failure pattern, repeated correction or prevention review | [Brainframe Incident Log](BRAINFRAME_INCIDENT_LOG.md); classify observed evidence and propose prevention; no automatic rule or test update. |
+| Major verified closure / accepted patch | [Collaboration Protocol](COLLABORATION_PROTOCOL.md); use checkpoint closure after verification; establish an approved savepoint for accepted patches before next workstream. No implied next-action permission. |
 
 Keep this matrix small. Procedures belong in their owning documents. Do not route to absent procedures as though they were available.

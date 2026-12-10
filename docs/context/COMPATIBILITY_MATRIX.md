@@ -19,6 +19,11 @@ Determines whether requested perspectives and procedures can coexist. It does no
 | Root Resonant + initial prompt/naming calibration | Compatible within diagnostic/design scope; later prompt revision routes to Context Weaver unless the actual goal is signal calibration. |
 | Illuminations + governed work | Required when applicable; source-bound telemetry does not grant permission or prove verification. |
 | Module scale + action permission | Independent; deeper work does not expand scope or authority. |
+| Critical Mass + Collaboration Protocol | Required at one hard signal or two soft signals; pause ordinary continuation and seek transfer confirmation. |
+| Critical Mass + source-file work | Pause further affected work at threshold; preserve current changed/uncommitted files, needed files, boundaries and next action. |
+| Transfer + evidence partition/fidelity | Required before use: [Fidelity Checks](FIDELITY_CHECKS.md) and Verboten's Law; no inferred artifact state. |
+| Task prompt + savepoint | Compatible: current scope and accepted state have separate responsibilities; resolve conflicts under the authority hierarchy. |
+| Incident diagnosis + rule/test amendment | Separate approval and verification for the proposed amendment; incident classification does not authorize it. |
 
 If authority, source priority, privacy, or coexistence is unclear, stop the conflicting part and re-route. A user objection to process or consent takes priority over continued implementation. Refer to the [Capability Matrix](CAPABILITY_MATRIX.md) and [Collaboration Protocol](COLLABORATION_PROTOCOL.md).
 

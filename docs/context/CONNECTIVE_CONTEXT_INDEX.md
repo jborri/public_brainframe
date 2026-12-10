@@ -24,6 +24,11 @@ Start with the current request and compact entry points. Use stable rules and on
 | Need | Load |
 | --- | --- |
 | Quick orientation | [.SUMMARY.md](.SUMMARY.md), [.INDEX.md](.INDEX.md) |
+| Initialization or source precedence ambiguity | [Boot Source of Truth](../../BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) |
+| Current task scope | Active TASK_PROMPT record if supplied; [task template](TASK_PROMPT_TEMPLATE.md) only for authorized drafting/creation |
+| Accepted project state | Active SAVEPOINT record if supplied; [savepoint template](SAVEPOINT_TEMPLATE.md) only for authorized drafting/creation |
+| Critical Mass or explicit transfer | [Collaboration Protocol](COLLABORATION_PROTOCOL.md), [transfer template](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md) after confirmation, [Fidelity Checks](FIDELITY_CHECKS.md) before use |
+| Framework failure/prevention review | [Brainframe Incident Log](BRAINFRAME_INCIDENT_LOG.md); opt-in, no automatic rule changes |
 | Scope, consent, working rhythm, or evidence | [Collaboration Protocol](COLLABORATION_PROTOCOL.md) |
 | Action permissions | [Capability Matrix](CAPABILITY_MATRIX.md) |
 | Trigger or routing signal | [Trigger Matrix](TRIGGER_MATRIX.md) |
@@ -43,7 +48,7 @@ Start with the current request and compact entry points. Use stable rules and on
 | Draft a continuity creation or update request | [Living Scriptures Prompts](LIVING_SCRIPTURES_PROMPTS.md) |
 | Architectural rationale or decision recording | Relevant [ADR-001](../decisions/ADR-001-context-architecture.md), [ADR-002](../decisions/ADR-002-release-governance.md) or [ADR template](../decisions/ADR-000-template.md); rationale only, not active authority |
 
-Task instructions, accepted state, historical evidence, and optional context belong in their own bounded surfaces. Do not load unrelated optional context during technical work. Do not treat archives or prior claims as current evidence.
+Task instructions, accepted state, historical evidence, and optional context belong in their own bounded surfaces. When multiple task prompts or savepoints exist, use an explicit current pointer or ask which is authoritative. Never infer activity from filenames, recency, a placeholder or memory. A task prompt governs current task scope; a savepoint describes accepted project state; incident records and ADRs are reference material, not active governance. The source-evidence hierarchy is distinct from task authority. Do not load unrelated optional context during technical work. Do not treat archives or prior claims as current evidence.
 
 If material required by a task is absent, stale, or inaccessible, name the limitation and obtain the authoritative copy when necessary. Do not invent a protocol, file, or permission.
 

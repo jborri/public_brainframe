@@ -17,6 +17,8 @@ Start with the current request and the smallest authoritative context needed. Us
 
 Keep optional context, historical evidence, project state, and stable rules separate. An index points to information; it does not duplicate it or grant authority.
 
+Use [Boot Source of Truth](BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) for initialization or source ambiguity. Bind definitions to current inspectable sources, not memory. Active task prompts carry current scope; accepted savepoints carry state; neither template nor historical record grants permission. Resolve ambiguous current pointers before using them.
+
 ## Consent and action
 
 Capability is not permission. Agreement, diagnostic findings, and audit approval do not authorize implementation. Obtain explicit approval for consequential changes within a defined scope. Do not expand the approved scope opportunistically.

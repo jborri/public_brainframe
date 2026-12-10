@@ -102,6 +102,16 @@ The fixtures are test specifications, not reported empirical results. Verificati
 
 Continuity preserves project knowledge without turning historical records into operational authority. Load these templates only for task-relevant continuity work.
 
+## State and adaptive governance
+
+- [Boot Source of Truth](BRAINFRAME_BOOT_SOURCE_OF_TRUTH.md) — platform-neutral initialization and source binding.
+- [Task Prompt Template](docs/context/TASK_PROMPT_TEMPLATE.md) — current task and approved scope.
+- [Savepoint Template](docs/context/SAVEPOINT_TEMPLATE.md) — accepted state and evidence.
+- [New-Chat Transfer Template](BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md) — bounded continuity transfer.
+- [Brainframe Incident Log](docs/context/BRAINFRAME_INCIDENT_LOG.md) — reusable failure triage and prevention, not automatic rule changes.
+
+Critical Mass pauses ordinary continuation at one hard signal or two soft signals; the Collaboration Protocol governs confirmation, transfer and checkpoint closure. Task, savepoint and incident templates contain no active or historical project records. Source precedence, task authority and action permission remain distinct.
+
 ## Architectural decision records (ADRs)
 
 - [ADR-000 — Template](docs/decisions/ADR-000-template.md): reusable decision record structure.

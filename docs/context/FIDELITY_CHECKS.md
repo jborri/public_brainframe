@@ -29,6 +29,14 @@ Name the two artifacts or states being compared, their versions, the method, fin
 
 Authority-bearing compression, splitting or relocation requires approved scope, protected gates and the [regression suite](CONTEXT_REGRESSION_TESTS.md). Phrase presence and reduced line count are not behavioral evidence. Restore the smallest missing rule if a hard gate regresses, after approval.
 
+## Savepoint gate
+
+Before recording accepted state in a [Savepoint](SAVEPOINT_TEMPLATE.md), establish accepted version/status and acceptance basis, change/non-change, verified behavior, output counts/metadata/artifact references where relevant, caveats, non-blockers, next workstream and inactive modules. Distinguish observed and unverified surfaces. Obtain applicable approval to write or update the record. Do not claim acceptance from structural checks alone.
+
+## Transfer fidelity gate
+
+For an authorized [transfer packet](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md), verify current objective, authority, workflow, changed/uncommitted/needed files, accepted decisions, risks, version identifiers, protected boundaries, authoritative sources, verification status, deferred ideas and next exact action. Apply Verboten's Law: tie each artifact claim to its actual evidence surface; mark missing evidence unverified. Do not infer current state from memory or prior summaries. Preserve privacy and do not transfer new authority.
+
 ## Closure
 
-Record accepted version, change and non-change, evidence, caveats and next workstream if a savepoint is requested. Verification is not permission to publish; see [Capability Matrix](CAPABILITY_MATRIX.md).
+Use the compact checkpoint specified by the [Collaboration Protocol](COLLABORATION_PROTOCOL.md) after major verified closure, keeping verified and accepted state distinct. Verification is not permission to publish; see [Capability Matrix](CAPABILITY_MATRIX.md).

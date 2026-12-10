@@ -49,3 +49,16 @@ Evidence must remain partitioned by source: observed artifacts, live outputs, co
 | Verboten's Law | Evidence-partition gate: keep memory, conversation, current files, uploads, exports, visible snippets and live tool output distinct; cite only what observed evidence supports. See [Fidelity Checks](FIDELITY_CHECKS.md). |
 
 Definitions are source-bound, not inferred from names. A header does not activate an operation or grant approval.
+
+## State and continuity distinctions
+
+| Term | Meaning / definition source |
+| --- | --- |
+| Task prompt | Current task scope and verification requirements; [template](TASK_PROMPT_TEMPLATE.md). Not stable law or additional approval. |
+| Savepoint | Record of accepted project state, evidence and boundaries; [template](SAVEPOINT_TEMPLATE.md). Not permission to change state. |
+| Critical Mass | Context-fidelity trigger reached at one hard signal or two soft signals, defined in [Collaboration Protocol](COLLABORATION_PROTOCOL.md). Not an autonomous action. |
+| Transfer packet | Bounded continuity reference for a receiving session; [template](../../BRAINFRAME_NEW_CHAT_TRANSFER_TEMPLATE.md). Not artifact proof or transferred permission. |
+| Checkpoint | Compact major verified closure report; distinct from a persisted savepoint and from new execution approval. |
+| Incident / learning note | Reusable failure pattern or contained lesson, classified under the [Incident Log](BRAINFRAME_INCIDENT_LOG.md); not automatically a rule. |
+
+Source precedence establishes which evidence or definitions support a claim; task authority establishes which instructions govern work. Neither grants action permission by itself.
