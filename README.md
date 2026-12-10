@@ -99,6 +99,14 @@ The fixtures are test specifications, not reported empirical results. Verificati
 
 Continuity preserves project knowledge without turning historical records into operational authority. Load these templates only for task-relevant continuity work.
 
+## Architectural decision records (ADRs)
+
+- [ADR-000 — Template](docs/decisions/ADR-000-template.md): reusable decision record structure.
+- [ADR-001 — Context architecture](docs/decisions/ADR-001-context-architecture.md): why the framework separates document responsibilities.
+- [ADR-002 — Release governance](docs/decisions/ADR-002-release-governance.md): why package classification and action approval are distinct.
+
+ADRs preserve architectural rationale, not active routing authority. Consult only when decision history or architectural rationale is relevant.
+
 ## Evaluation
 
 Future evaluation should compare observable outcomes under matched tasks, models, tools, and inputs. Candidate measures include context consumption, scope fidelity, consent integrity, evidence integrity, continuity, and regression resistance.
@@ -107,4 +115,4 @@ No comparative performance claim is made by this foundation.
 
 ## Status
 
-Private release-staging draft. This documentation-only skeleton includes foundation, governance, fidelity and continuity layers. It is not a production agent runtime. Final release review and independent behavioral evaluation remain pending. No public release or licensing decision has been made.
+Private release-staging draft. This documentation-only skeleton includes foundation, governance, fidelity and continuity layers, with architectural decision records. It is not a production agent runtime. Final release review and independent behavioral evaluation remain pending. No public release or licensing decision has been made.

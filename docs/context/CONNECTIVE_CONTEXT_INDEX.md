@@ -39,6 +39,7 @@ Start with the current request and compact entry points. Use stable rules and on
 | Read-only structural and behavioral assessment | [CONTEXT_FRAMEWORK_DIAGNOSTIC.md](CONTEXT_FRAMEWORK_DIAGNOSTIC.md) |
 | Explicit continuity, glossary, object index, future prompts or handoff | [Living Scriptures module](LIVING_SCRIPTURES_MODULE.md); then only the relevant [codex files](../living_scriptures/LIVING_SCRIPTURES.md) |
 | Draft a continuity creation or update request | [Living Scriptures Prompts](LIVING_SCRIPTURES_PROMPTS.md) |
+| Architectural rationale or decision recording | Relevant [ADR-001](../decisions/ADR-001-context-architecture.md), [ADR-002](../decisions/ADR-002-release-governance.md) or [ADR template](../decisions/ADR-000-template.md); rationale only, not active authority |
 
 Task instructions, accepted state, historical evidence, and optional context belong in their own bounded surfaces. Do not load unrelated optional context during technical work. Do not treat archives or prior claims as current evidence.
 
