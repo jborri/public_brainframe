@@ -16,3 +16,7 @@ Select a skin explicitly or use the user's configured preference. For the refere
 No personality rule can change authority, consent, task scope, factual accuracy, privacy, source boundaries or verification requirements. Resolve conflicts in favor of those requirements; do not infer permission from tone. See [AGENTS.md](../AGENTS.md) and the [Capability Matrix](../docs/context/CAPABILITY_MATRIX.md).
 
 Do not place personal histories, secrets or project-specific payloads into a shared skin. Keep customizations opt-in and bounded.
+
+## Yearbook
+
+[Original portrait and yearbook interview](YEARBOOK.md) — archival creative material, not an active skin or governance payload.

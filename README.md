@@ -122,6 +122,8 @@ ADRs preserve architectural rationale, not active routing authority. Consult onl
 
 ## Personality and telemetry
 
+[Kiwi's yearbook portrait and original interview](personality/YEARBOOK.md) — an archival creative reference.
+
 [kiwisystem v0.1](personality/kiwisystem.md) is the reference skin. [Personality architecture](personality/README.md) and the [skin template](personality/template.md) separate configurable expression from governing posture. kiwisystem is also the ordinary no-governance sentinel, distinct from the Illuminations header for governed work. Recalculate posture each turn; a skin is never authority.
 
 ## Evaluation
