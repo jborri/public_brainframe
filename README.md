@@ -146,6 +146,10 @@ Continuity preserves project knowledge without turning historical records into o
 
 Critical Mass pauses ordinary continuation at one hard signal or two soft signals; the Collaboration Protocol governs confirmation, transfer and checkpoint closure. Task, savepoint and incident templates contain no active or historical project records. Source precedence, task authority and action permission remain distinct.
 
+## Optional interpretive references
+
+[Reference index](docs/references/README.md) — task-relevant mathematical and philosophical comparisons. These are not governing context, experimental evidence, or runtime requirements; they are excluded from default boot.
+
 ## Architectural decision records (ADRs)
 
 - [ADR-000 — Template](docs/decisions/ADR-000-template.md): reusable decision record structure.
