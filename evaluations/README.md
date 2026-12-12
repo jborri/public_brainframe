@@ -16,6 +16,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | BF-EVAL-01 | [Unified policy and reservation design continuity](BF-EVAL-01/UNIFIED_POLICY_DESIGN_CONTINUITY.md) | BF-CP-EVAL-12; candidate reference reconciliation, UP-B04 next, freeze blocked |
 | BF-EVAL-01 | [Case reconciliation continuity](BF-EVAL-01/CASE_RECONCILIATION_CONTINUITY.md) | BF-CP-EVAL-13; 350 offline parents represented by 382 candidate children; CR-01–05 readiness review next; freeze blocked |
 | BF-EVAL-01 | [Substantive reconciliation continuity](BF-EVAL-01/SUBSTANTIVE_RECONCILIATION_CONTINUITY.md) | BF-CP-EVAL-14; Batches 01–15 and Seed Alignment preserved; Batch 16 next; freeze blocked |
+| BF-EVAL-01 | [Substantive reconciliation, Batches 16–25](BF-EVAL-01/SUBSTANTIVE_RECONCILIATION_16_25.md) | BF-CP-EVAL-15 · 249 of 350 offline parents in primary review · Batch 26 next · freeze blocked |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
