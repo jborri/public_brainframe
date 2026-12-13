@@ -30,6 +30,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | BF-EVAL-01 | [Tranche 1 conditional construction freezepoint](BF-EVAL-01/TRANCHE_1_CONDITIONAL_FREEZE.md) | BF-CP-EVAL-26 · operator specification acceptance recorded; conditional freeze; independent acceptance and separate implementation approval outstanding |
 | BF-EVAL-01 | [Tranche 1 accepted construction freezepoint](BF-EVAL-01/TRANCHE_1_CONSTRUCTION_FREEZE.md) | BF-CP-EVAL-27 · MA04 frozen; bounded AI-assisted review arrangement accepted; separate implementation authorization outstanding |
 | BF-EVAL-01 | [Tranche 1 partial construction continuity](BF-EVAL-01/TRANCHE_1_PARTIAL_CONSTRUCTION_CONTINUITY.md) | BF-CP-EVAL-28 · five private source passes; issuance referent binding outstanding; dispatch blocked; not run or qualified |
+| BF-EVAL-01 | [Tranche 1 trusted-source continuity](BF-EVAL-01/TRANCHE_1_TRUSTED_SOURCE_CONTINUITY.md) | BF-CP-EVAL-29 · Passes 06–11 under MA04 and MA05 · external authentication and channel provisioning unresolved · dispatch blocked · not run or qualified |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
