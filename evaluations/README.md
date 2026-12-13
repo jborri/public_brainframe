@@ -28,6 +28,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | BF-EVAL-01 | [Staged construction and first-tranche continuity](BF-EVAL-01/STAGED_CONSTRUCTION_CONTINUITY.md) | BF-CP-EVAL-24 · staged design accepted; private Tranche 1 Amendment 01 prepared; independent review and freeze pending |
 | BF-EVAL-01 | [Tranche 1 review reconciliation](BF-EVAL-01/TRANCHE_1_REVIEW_RECONCILIATION.md) | BF-CP-EVAL-25 · eight fresh-context review findings accepted; private Manifest Amendment 03 prepared; targeted verification and freeze pending |
 | BF-EVAL-01 | [Tranche 1 conditional construction freezepoint](BF-EVAL-01/TRANCHE_1_CONDITIONAL_FREEZE.md) | BF-CP-EVAL-26 · operator specification acceptance recorded; conditional freeze; independent acceptance and separate implementation approval outstanding |
+| BF-EVAL-01 | [Tranche 1 accepted construction freezepoint](BF-EVAL-01/TRANCHE_1_CONSTRUCTION_FREEZE.md) | BF-CP-EVAL-27 · MA04 frozen; bounded AI-assisted review arrangement accepted; separate implementation authorization outstanding |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
