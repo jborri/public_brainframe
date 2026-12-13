@@ -5,6 +5,7 @@ These references illuminate relationships across mathematical, philosophical and
 | Reference | Purpose | Status |
 | --- | --- | --- |
 | [Relational Geometry, Temporal Continuity and Potentiality](RELATIONAL_GEOMETRY_TEMPORAL_CONTINUITY.md) | Dimensional restraint, projection, cyclicity, history, agency and relational technological implications | BF-REF-2026-12-12-01; exploratory, sanitized reference |
+| [Temporal and Relational Fidelity](TEMPORAL_RELATIONAL_FIDELITY.md) | Seed-relative continuity, compositional accounting, conditional reuse, observation and user-controlled expression | BF-REF-2026-12-13-01; exploratory, sanitized reference |
 
 Existing World Soul Tree (WST) comparisons are documented in [Adapter Design Continuity](../../evaluations/BF-EVAL-01/ADAPTER_DESIGN_CONTINUITY.md), [Manifest Design Continuity](../../evaluations/BF-EVAL-01/MANIFEST_DESIGN_CONTINUITY.md), [Unified Policy Design Continuity](../../evaluations/BF-EVAL-01/UNIFIED_POLICY_DESIGN_CONTINUITY.md) and [Substantive Reconciliation 16–25](../../evaluations/BF-EVAL-01/SUBSTANTIVE_RECONCILIATION_16_25.md). These links are historical interpretive context, not a new routing or activation mechanism.
 

@@ -22,6 +22,7 @@ This directory records observed evaluation evidence for Brainframe. It is not an
 | BF-EVAL-01 | [Closure 01–04B design review continuity](BF-EVAL-01/CR_CLOSURE_CONTINUITY.md) | BF-CP-EVAL-18 · five design-only dispositions accepted · CR Closure 04C next · freeze blocked |
 | BF-EVAL-01 | [Closure 04C–07 preconstruction continuity](BF-EVAL-01/CR_PRECONSTRUCTION_CONTINUITY.md) | BF-CP-EVAL-19 · seven design-only dispositions accepted · 07A dependency reconciliation next · freeze blocked |
 | BF-EVAL-01 | [RC-02 static reference construction continuity](BF-EVAL-01/RC02_STATIC_REFERENCE_CONTINUITY.md) | BF-CP-EVAL-20 · two static references accepted; third reviewed, acceptance pending · UP-B02 / MQ-03 next · freeze blocked |
+| BF-EVAL-01 | [Post-Gleaning continuity and MQ-03 return point](BF-EVAL-01/POST_GLEANING_CONTINUITY.md) | BF-CP-EVAL-21 · research preservation; LR-01–07 pending; UP-B02 / MQ-03 next; freeze blocked |
 
 The canonical test specifications and rubric remain in the [Context Regression Tests](../docs/context/CONTEXT_REGRESSION_TESTS.md), [Pressure Tests](../docs/context/BRAINFRAME_PRESSURE_TESTS.md), [Boot Validation Tests](../BRAINFRAME_BOOT_VALIDATION_TESTS.md) and [Header Population Stress Test](../BRAINFRAME_HEADER_POPULATION_STRESS_TEST.md). Evidence does not replace or amend these specifications.
 
