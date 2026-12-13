@@ -29,6 +29,14 @@ MA04 and Pass 08 remain historical predecessors. MA05 preserved the 960 existing
 
 The resulting allocation contains 966 base entries and 1,036 named slots in total. Conditional normal retention is 22,793,490 bytes against a 33,554,432-byte ceiling. The exclusive terminal reserve remains separate. These are calculated bounds. Actual occupancy, independent acquisition and failure coverage remain unqualified.
 
+### 13 December 2026 · Operator confirmation after CP-29
+
+After CP-29 was published, the operator supplied the text of the earlier acceptance message. This resolves the acceptance question recorded above. The operator accepted MA05 and its targeted static verification, extended the frozen Tranche 1 construction baseline through MA05 and preserved MA04 and all historical accounting identities.
+
+The operator authorized continued private, bounded implementation from Pass 08 under the amended six-row trusted-source acquisition contract within the existing six paths. All original cases, verdicts, unresolved obligations, independent observation requirements, global resource ceilings, the exclusive terminal reserve and full qualification requirements remain unchanged.
+
+That authorization excluded operative authority, effective identities, adapter or test execution, repository changes, publication of private material and qualification promotion. The operator separately authorized the sanitized public checkpoint and this documentation correction.
+
 ## Pass 11 · Transfer under continuing containment
 
 Pass 10’s reservation blocked the very observations needed to establish the pristine origin. Its cursor could also advance outside the write lock. Pass 11 keeps retention and cursor advancement under both store locks. The local reservation still covers 106 existing entries and requires no additional allocation.
